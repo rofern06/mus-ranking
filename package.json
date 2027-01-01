@@ -1,0 +1,1 @@
+{"description":"Shared mus ranking for a group of friends — project #1 of the 12 AI Projects experiment","engines":{"node":">=20"},"name":"mus-ranking","private":true,"scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
